@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="LaunchTheme" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="android:windowBackground">@drawable/launch_background</item>
+    </style>
+
+    <style name="NormalTheme" parent="Theme.AppCompat.Dark.NoActionBar">
+        <item name="android:windowBackground">@android:color/black</item>
+    </style>
+    
+    <style name="AppTheme" parent="Theme.AppCompat.Dark.NoActionBar">
+        <item name="colorPrimary">#4A6FA5</item>
+        <item name="colorPrimaryDark">#3A5A85</item>
+        <item name="colorAccent">#50C9C3</item>
+    </style>
+</resources>
